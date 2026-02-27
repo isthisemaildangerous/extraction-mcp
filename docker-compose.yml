@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  pdf-mcp:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      # Uncomment and set a strong secret to require auth:
+      # API_KEY: your-secret-token-here
+    restart: unless-stopped
